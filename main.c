@@ -1,4 +1,5 @@
 #include "push_swap.h"
+
 int	main(int argc, char **argv)
 {
 	t_data	d;
@@ -17,8 +18,10 @@ int	main(int argc, char **argv)
 		return (1);
 	if (ft_dupl(d.a) < 0)
 		return (ft_lstclear(&d.a), 1);
-	if (!ft_is_sorted(d.a))
+	if (strategy == MEDIUM)
 		medium(&d);
+	else if (!ft_is_sorted(d.a))
+		ft_selection_sort(&d);
 	ft_lstclear(&d.a);
 	ft_lstclear(&d.b);
 	return (0);

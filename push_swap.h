@@ -6,7 +6,7 @@
 /*   By: aakhiyat <aakhiyat@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/17 14:49:09 by idaitihy          #+#    #+#             */
-/*   Updated: 2026/12/29 20:25:57 by aakhiyat         ###   ########.fr       */
+/*   Updated: 2026/12/31 21:34:33 by aakhiyat         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -61,7 +61,7 @@ int		ft_strcmp(const char *str1, const char *str2);
 int		ft_flags(int ac, char **av, int *strategy, int *bench);
 
 /* disorder*/
-double	ft_disorder(t_node *a);
+double	ft_disorder(t_data *a);
 
 /* split */
 char	**ft_split(char const *s, char c);
@@ -97,6 +97,8 @@ void	ft_rra(t_data *d);
 void	ft_rrb(t_data *d);
 void	ft_rrr(t_data *d);
 int		ft_is_sorted(t_node *s);
+void	ft_putnbr(int nb);
+void	ft_putchar(char c);
 
 /* simple Algorithm */
 int		ft_min_pos(t_node *a);

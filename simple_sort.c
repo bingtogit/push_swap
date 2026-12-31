@@ -6,7 +6,7 @@
 /*   By: aakhiyat <aakhiyat@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/25 09:50:24 by idaitihy          #+#    #+#             */
-/*   Updated: 2026/12/30 20:23:21 by aakhiyat         ###   ########.fr       */
+/*   Updated: 2026/12/31 21:32:39 by aakhiyat         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -67,8 +67,6 @@ void	ft_selection_sort(t_data *data)
 {
 	int	pos;
 
-	if (ft_is_sorted(data) == 1)
-		return ;
 	while (ft_lstsize(data->a) != 2)
 	{
 		pos = ft_min_pos(data->a);

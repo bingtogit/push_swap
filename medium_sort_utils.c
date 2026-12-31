@@ -6,7 +6,7 @@
 /*   By: aakhiyat <aakhiyat@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/29 17:03:50 by aakhiyat          #+#    #+#             */
-/*   Updated: 2026/12/29 20:23:39 by aakhiyat         ###   ########.fr       */
+/*   Updated: 2026/12/31 21:27:42 by aakhiyat         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -86,7 +86,7 @@ void	push_back(t_data *data)
 	size = ft_lstsize(data->b);
 	while (data->b)
 	{
-		pos = ft_max_pos(data->a, size);
+		pos = ft_max_pos(data->a, size - 1);
 		if (pos <= size / 2)
 		{
 			while (pos-- > 0)
@@ -94,9 +94,9 @@ void	push_back(t_data *data)
 		}
 		else
 		{
-			pos = pos - size;
+			pos = size - pos;
 			while (pos-- > 0)
-				ft_rra(data);
+				ft_rrb(data);
 		}
 		ft_pa(data);
 		size--;
