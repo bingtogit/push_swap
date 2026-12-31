@@ -6,7 +6,7 @@
 /*   By: aakhiyat <aakhiyat@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/17 14:49:09 by idaitihy          #+#    #+#             */
-/*   Updated: 2026/12/28 16:03:37 by aakhiyat         ###   ########.fr       */
+/*   Updated: 2026/12/29 20:25:57 by aakhiyat         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -53,6 +53,7 @@ typedef struct s_data
 	int		rra;
 	int		rrb;
 	int		rrr;
+	double	disorder;
 }	t_data;
 
 /* Flag parsing */
@@ -101,5 +102,13 @@ int		ft_is_sorted(t_node *s);
 int		ft_min_pos(t_node *a);
 void	ft_bring_top(t_data *d, int pos);
 void	ft_selection_sort(t_data *d);
+
+/* medium Algorithm */
+void medium(t_data *data);
+int	ft_chunk_size(int size);
+int	ft_max_pos(t_node *b, int max);
+void	ft_indexing(t_node *node);
+void	push_to_b(t_data *data, int size);
+void	push_back(t_data *data);
 
 #endif

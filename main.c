@@ -18,7 +18,7 @@ int	main(int argc, char **argv)
 	if (ft_dupl(d.a) < 0)
 		return (ft_lstclear(&d.a), 1);
 	if (!ft_is_sorted(d.a))
-		ft_selection_sort(&d);
+		medium(&d);
 	ft_lstclear(&d.a);
 	ft_lstclear(&d.b);
 	return (0);
